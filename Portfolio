@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charleston Cortes - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-blue-700 via-indigo-700 to-purple-700 text-white py-16 shadow-xl">
+    <div class="container mx-auto text-center">
+      <h1 class="text-5xl font-extrabold tracking-wide">Hi, I'm Charleston Cortes</h1>
+      <p class="text-lg mt-4 opacity-90">Customer Service Representative | Technical Support</p>
+      <div class="mt-4 space-x-4">
+        <a href="mailto:charlestoncortes99@gmail.com" class="text-blue-200 hover:text-white transition">📧 Email</a>
+        <span>|</span>
+        <span>📱 0938 533 4206</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Me -->
+  <section class="container mx-auto px-6 py-16">
+    <h2 class="text-3xl font-semibold mb-6 border-b border-gray-700 pb-2">About Me</h2>
+    <p class="leading-relaxed text-gray-300 text-lg">
+      I'm Charleston Cortes, a dedicated and detail-oriented professional with over 3 years of experience in customer service and technical support. I specialize in assisting customer inquiries, troubleshooting device issues, and ensuring client satisfaction. With strong communication skills and a passion for helping others, I thrive in dynamic environments where problem-solving is key.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section class="bg-gray-800 py-16">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-semibold mb-6 border-b border-gray-600 pb-2">Skills</h2>
+      <div class="grid md:grid-cols-2 gap-6 text-gray-300">
+        <ul class="list-disc list-inside space-y-2">
+          <li>Customer Support & Service</li>
+          <li>Technical Troubleshooting</li>
+          <li>Strong Communication Skills</li>
+        </ul>
+        <ul class="list-disc list-inside space-y-2">
+          <li>Problem Solving</li>
+          <li>Fluent in English & Filipino</li>
+          <li>Adaptability & Teamwork</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience -->
+  <section class="container mx-auto px-6 py-16">
+    <h2 class="text-3xl font-semibold mb-6 border-b border-gray-700 pb-2">Work Experience</h2>
+    <div class="mb-8">
+      <h3 class="text-2xl font-bold">Technical Support Representative / CSR</h3>
+      <p class="text-gray-400 italic">Qualfon, Cebu, Philippines | 2019 - 2022</p>
+      <ul class="list-disc list-inside mt-3 space-y-2 text-gray-300">
+        <li>Assisted customers with inquiries and product support.</li>
+        <li>Troubleshot and resolved device-related issues.</li>
+        <li>Maintained high satisfaction ratings through excellent service.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="bg-gray-800 py-16">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-semibold mb-6 border-b border-gray-600 pb-2">Education</h2>
+      <div class="mb-6">
+        <h3 class="text-2xl font-bold">Cebu Technological University</h3>
+        <p class="text-gray-400">Bachelor of Elementary Education | 2015 - 2019</p>
+      </div>
+      <div>
+        <h3 class="text-2xl font-bold">Felipe Verallo Memorial Foundation Inc.</h3>
+        <p class="text-gray-400">High School | 2011 - 2015</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="container mx-auto px-6 py-16 text-center">
+    <h2 class="text-3xl font-semibold mb-6 border-b border-gray-700 pb-2">Get in Touch</h2>
+    <p class="mb-4 text-gray-300">Feel free to reach out for opportunities or collaborations.</p>
+    <p class="mb-2">📧 <a href="mailto:charlestoncortes99@gmail.com" class="text-blue-400 hover:text-white transition">charlestoncortes99@gmail.com</a></p>
+    <p>📱 0938 533 4206</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-r from-blue-700 via-indigo-700 to-purple-700 text-white text-center py-6">
+    <p>&copy; 2025 Charleston Cortes. Built with passion and dedication.</p>
+  </footer>
+</body>
+</html>
